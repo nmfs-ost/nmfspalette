@@ -7,3 +7,5 @@
 ^README\.Rmd$
 ^\.octocov\.yml$
 ^\.devcontainer$
+^\.positai$
+^\.claude$

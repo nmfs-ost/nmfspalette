@@ -71,11 +71,9 @@ library(ggplot2)
 ggplot(mtcars, aes(x = mpg, y = disp, color = as.factor(cyl))) +
   geom_point(size = 3) +
   nmfspalette::theme_nmfs(discrete = TRUE, interpolate = TRUE, palette = "crustacean")
-#> Warning: This function may not work if your `ggplot2` version is below 4.0.0. Update your package version to utilize this new function!
-#> This warning is displayed once per session.
 ```
 
-<img src="man/figures/README-theme_example-1.png" width="100%" />
+<img src="man/figures/README-theme_example-1.png" alt="" width="100%" />
 
 ## Palettes
 
@@ -85,7 +83,7 @@ Use the `all_nmfs_palettes()` function to see all available palettes.
 all_nmfs_palettes()
 ```
 
-<img src="man/figures/README-all_pals-1.png" width="100%" />
+<img src="man/figures/README-all_pals-1.png" alt="" width="100%" />
 
 Use the `display_nmfs_palette()` function to see a specific palette.
 
@@ -99,7 +97,7 @@ These palettes contain 4 or 6 colors.
 display_nmfs_palette("oceans", 6)
 ```
 
-<img src="man/figures/README-displ_oceans-1.png" width="100%" />
+<img src="man/figures/README-displ_oceans-1.png" alt="" width="100%" />
 
 #### waves
 
@@ -107,7 +105,7 @@ display_nmfs_palette("oceans", 6)
 display_nmfs_palette("waves", 4)
 ```
 
-<img src="man/figures/README-displ_waves-1.png" width="100%" />
+<img src="man/figures/README-displ_waves-1.png" alt="" width="100%" />
 
 #### seagrass
 
@@ -115,7 +113,7 @@ display_nmfs_palette("waves", 4)
 display_nmfs_palette("seagrass", 4)
 ```
 
-<img src="man/figures/README-displ_seagrass-1.png" width="100%" />
+<img src="man/figures/README-displ_seagrass-1.png" alt="" width="100%" />
 
 #### urchin
 
@@ -123,7 +121,7 @@ display_nmfs_palette("seagrass", 4)
 display_nmfs_palette("urchin", 4)
 ```
 
-<img src="man/figures/README-displ_urchin-1.png" width="100%" />
+<img src="man/figures/README-displ_urchin-1.png" alt="" width="100%" />
 
 #### crustacean
 
@@ -131,7 +129,7 @@ display_nmfs_palette("urchin", 4)
 display_nmfs_palette("crustacean", 4)
 ```
 
-<img src="man/figures/README-displ_crustacean-1.png" width="100%" />
+<img src="man/figures/README-displ_crustacean-1.png" alt="" width="100%" />
 
 #### coral
 
@@ -139,7 +137,7 @@ display_nmfs_palette("crustacean", 4)
 display_nmfs_palette("coral", 4)
 ```
 
-<img src="man/figures/README-displ_coral-1.png" width="100%" />
+<img src="man/figures/README-displ_coral-1.png" alt="" width="100%" />
 
 #### regional (discrete)
 
@@ -147,7 +145,7 @@ display_nmfs_palette("coral", 4)
 display_nmfs_palette("regional", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web-1.png" width="100%" />
+<img src="man/figures/README-displ_regional_web-1.png" alt="" width="100%" />
 
 ##### Alternative regional palettes
 
@@ -163,13 +161,13 @@ as opposed to alternative palette 2.
 nmfspalette::display_nmfs_palette("regional_alt1", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web2-1.png" width="100%" />
+<img src="man/figures/README-displ_regional_web2-1.png" alt="" width="100%" />
 
 ``` r
 nmfspalette::display_nmfs_palette("regional_alt2", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web3-1.png" width="100%" />
+<img src="man/figures/README-displ_regional_web3-1.png" alt="" width="100%" />
 
 ### NOAA Fisheries complementary colors
 
@@ -189,7 +187,7 @@ These palettes contain 4 colors.
 display_nmfs_palette("background_sky", 4)
 ```
 
-<img src="man/figures/README-displ_background_sky-1.png" width="100%" />
+<img src="man/figures/README-displ_background_sky-1.png" alt="" width="100%" />
 
 #### background green
 
@@ -197,7 +195,7 @@ display_nmfs_palette("background_sky", 4)
 display_nmfs_palette("background_green", 4)
 ```
 
-<img src="man/figures/README-displ_background_green-1.png" width="100%" />
+<img src="man/figures/README-displ_background_green-1.png" alt="" width="100%" />
 
 #### background gray
 
@@ -205,7 +203,7 @@ display_nmfs_palette("background_green", 4)
 display_nmfs_palette("background_gray", 4)
 ```
 
-<img src="man/figures/README-displ_background_gray-1.png" width="100%" />
+<img src="man/figures/README-displ_background_gray-1.png" alt="" width="100%" />
 
 ### NOAA core colors (Fisheries version)
 
@@ -215,7 +213,7 @@ This palette contains 11 colors.
 display_nmfs_palette("core", 11)
 ```
 
-<img src="man/figures/README-displ_core-1.png" width="100%" />
+<img src="man/figures/README-displ_core-1.png" alt="" width="100%" />
 
 ### NOAA alert colors
 
@@ -227,7 +225,7 @@ These palettes contain 4 colors.
 display_nmfs_palette("alert_red", 4)
 ```
 
-<img src="man/figures/README-displ_alert_red-1.png" width="100%" />
+<img src="man/figures/README-displ_alert_red-1.png" alt="" width="100%" />
 
 #### alert orange
 
@@ -235,7 +233,7 @@ display_nmfs_palette("alert_red", 4)
 display_nmfs_palette("alert_orange", 4)
 ```
 
-<img src="man/figures/README-displ_alert_orange-1.png" width="100%" />
+<img src="man/figures/README-displ_alert_orange-1.png" alt="" width="100%" />
 
 #### alert yellow
 
@@ -243,7 +241,7 @@ display_nmfs_palette("alert_orange", 4)
 display_nmfs_palette("alert_yellow", 4)
 ```
 
-<img src="man/figures/README-displ_alert_yellow-1.png" width="100%" />
+<img src="man/figures/README-displ_alert_yellow-1.png" alt="" width="100%" />
 
 #### alert green
 
@@ -251,7 +249,7 @@ display_nmfs_palette("alert_yellow", 4)
 display_nmfs_palette("alert_green", 4)
 ```
 
-<img src="man/figures/README-displ_alert_green-1.png" width="100%" />
+<img src="man/figures/README-displ_alert_green-1.png" alt="" width="100%" />
 
 ## Examples
 
@@ -284,7 +282,7 @@ p <- ggplot(iris, aes(Sepal.Width, Sepal.Length, color = Species)) +
 p
 ```
 
-<img src="man/figures/README-default_plot-1.png" width="100%" />
+<img src="man/figures/README-default_plot-1.png" alt="" width="100%" />
 
 `scale_fill_nmfs()` does not have a default and therefore requires a
 named argument, this is an example using the “crustacean” palette:
@@ -295,25 +293,38 @@ ggplot(faithfuld, aes(waiting, eruptions)) +
   scale_fill_nmfs(palette = "crustacean", discrete = FALSE, reverse = TRUE)
 ```
 
-<img src="man/figures/README-scale_fill_example-1.png" width="100%" />
+<img src="man/figures/README-scale_fill_example-1.png" alt="" width="100%" />
 
 ------------------------------------------------------------------------
 
-## Disclaimer
+## NOAA Disclaimer & SI Use Disclosure
 
-“The United States Department of Commerce (DOC) GitHub project code is
-provided on an ‘as is’ basis and the user assumes responsibility for its
-use. DOC has relinquished control of the information and no longer has
-responsibility to protect the integrity, confidentiality, or
-availability of the information. Any claims against the Department of
-Commerce stemming from the use of its GitHub project will be governed by
-all applicable Federal law. Any reference to specific commercial
-products, processes, or services by service mark, trademark,
+This repository is a scientific product and is not official
+communication of the National Oceanic and Atmospheric Administration, or
+the United States Department of Commerce. All NOAA GitHub project code
+is provided on an ‘as is’ basis and the user assumes responsibility for
+its use. Any claims against the Department of Commerce or Department of
+Commerce bureaus stemming from the use of this GitHub project will be
+governed by all applicable Federal laws. Any reference to specific
+commercial products, processes, or services by service mark, trademark,
 manufacturer, or otherwise, does not constitute or imply their
-endorsement, recommendation or favoring by the Department of Commerce.
+endorsement, recommendation, or favoring by the Department of Commerce.
 The Department of Commerce seal and logo, or the seal and logo of a DOC
 bureau, shall not be used in any manner to imply endorsement of any
-commercial product or activity by DOC or the United States Government.”
+commercial product or activity by DOC or the United States Government.
+
+Software code created by U.S. Government employees is not subject to
+copyright in the United States (17 U.S.C. section 105). The United
+States/Department of Commerce reserve all rights to seek and obtain
+copyright protection in countries other than the United States for
+Software authored in its entirety by the Department of Commerce. To this
+end, the Department of Commerce hereby grants to Recipient a
+royalty-free, nonexclusive license to use, copy, and create derivative
+works of the Software outside of the United States.
+
+The code and writing in this repository was augmented using generative
+Super Intelligence (GenSI) such as GitHub Copilot, Claude Code, Gemini,
+etc. Qualified NOAA staff verified it for accuracy.
 
 ------------------------------------------------------------------------
 
