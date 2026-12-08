@@ -13,7 +13,7 @@ is "oceans".}
 \item{reverse}{Boolean indicating whether the palette should be reversed.
 Default value is FALSE.}
 
-\item{...}{Additional arguments to pass to \code{\link[grDevices:colorRamp]{grDevices::colorRampPalette()}}.}
+\item{...}{Additional arguments to pass to \code{\link[grDevices:colorRampPalette]{grDevices::colorRampPalette()}}.}
 }
 \description{
 Return function to interpolate a nmfs color palette

@@ -26,9 +26,9 @@ Default is FALSE.}
 objects should interpolated from palettes, with the alternative that only the
 defined colors in the palette are used. Default is TRUE.}
 
-\item{...}{Additional arguments passed to: \code{\link[ggplot2:scale_gradient]{ggplot2::scale_color_gradientn()}}
+\item{...}{Additional arguments passed to: \code{\link[ggplot2:scale_color_gradientn]{ggplot2::scale_color_gradientn()}}
 when \code{discrete} is TRUE; \code{\link[ggplot2:discrete_scale]{ggplot2::discrete_scale()}} when \code{discrete} is FALSE
-and \code{interpolate} is TRUE; and \code{\link[ggplot2:scale_manual]{ggplot2::scale_color_manual()}} when \code{discrete}
+and \code{interpolate} is TRUE; and \code{\link[ggplot2:scale_color_manual]{ggplot2::scale_color_manual()}} when \code{discrete}
 is FALSE and \code{interpolate} is FALSE.}
 }
 \description{
