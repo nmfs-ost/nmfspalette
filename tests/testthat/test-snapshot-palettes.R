@@ -41,11 +41,11 @@ test_that("nmfs_theme() works", {
 
   expect_snapshot(
     theme_nmfs(palette = "crustacean", discrete = TRUE, interpolate = TRUE),
-    cnd_class = TRUE
+    cnd_class = FALSE
   )
 
   expect_snapshot(
     theme_nmfs(palette = "oceans", discrete = TRUE, interpolate = FALSE),
-    cnd_class = TRUE
+    cnd_class = FALSE
   )
 })

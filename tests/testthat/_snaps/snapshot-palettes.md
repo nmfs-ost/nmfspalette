@@ -30,7 +30,7 @@
     Code
       theme_nmfs(palette = "urchin", discrete = FALSE)
     Output
-      <theme> List of 146
+      <theme>List of 146
        $ line                            : <ggplot2::element_line>
         ..@ colour       : chr "black"
         ..@ linewidth    : num 0.636
@@ -59,7 +59,8 @@
         ..@ vjust        : num 0.5
         ..@ angle        : num 0
         ..@ lineheight   : num 0.9
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : logi FALSE
         ..@ inherit.blank: logi TRUE
        $ title                           : <ggplot2::element_text>
@@ -107,7 +108,8 @@
         ..@ fill       : NULL
        $ spacing                         : 'simpleUnit' num 7points
         ..- attr(*, "unit")= int 8
-       $ margins                         : <ggplot2::margin> num [1:4] 7 7 7 7
+       $ margins                         : <ggplot2::margin> 'simpleUnit' num [1:4] 7points 7points 7points 7points
+       .. - attr(*, "unit")= int 8
        $ aspect.ratio                    : NULL
        $ axis.title                      : NULL
        $ axis.title.x                    : <ggplot2::element_text>
@@ -122,7 +124,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 3.5 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 3.5points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.top                : <ggplot2::element_text>
@@ -137,7 +140,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 3.5 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 3.5points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.bottom             : NULL
@@ -153,7 +157,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num 90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 3.5 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 3.5points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.y.left               : NULL
@@ -169,7 +174,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num -90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 3.5
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 3.5points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text                       : <ggplot2::element_text>
@@ -199,7 +205,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 2.8 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 2.8points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.x.top                 : <ggplot2::element_text>
@@ -214,7 +221,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 2.8 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 2.8points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.x.bottom              : NULL
@@ -230,7 +238,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.y.left                : NULL
@@ -246,7 +255,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.theta                 : NULL
@@ -262,7 +272,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.ticks                      : <ggplot2::element_line>
@@ -390,6 +401,7 @@
        $ legend.justification.right      : NULL
        $ legend.justification.inside     : NULL
         [list output truncated]
+       - attr(*, "class")= chr "gg"
        @ complete: logi TRUE
        @ validate: logi TRUE
 
@@ -398,7 +410,7 @@
     Code
       theme_nmfs(palette = "crustacean", discrete = TRUE, interpolate = TRUE)
     Output
-      <theme> List of 146
+      <theme>List of 146
        $ line                            : <ggplot2::element_line>
         ..@ colour       : chr "black"
         ..@ linewidth    : num 0.636
@@ -427,7 +439,8 @@
         ..@ vjust        : num 0.5
         ..@ angle        : num 0
         ..@ lineheight   : num 0.9
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : logi FALSE
         ..@ inherit.blank: logi TRUE
        $ title                           : <ggplot2::element_text>
@@ -475,7 +488,8 @@
         ..@ fill       : NULL
        $ spacing                         : 'simpleUnit' num 7points
         ..- attr(*, "unit")= int 8
-       $ margins                         : <ggplot2::margin> num [1:4] 7 7 7 7
+       $ margins                         : <ggplot2::margin> 'simpleUnit' num [1:4] 7points 7points 7points 7points
+       .. - attr(*, "unit")= int 8
        $ aspect.ratio                    : NULL
        $ axis.title                      : NULL
        $ axis.title.x                    : <ggplot2::element_text>
@@ -490,7 +504,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 3.5 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 3.5points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.top                : <ggplot2::element_text>
@@ -505,7 +520,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 3.5 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 3.5points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.bottom             : NULL
@@ -521,7 +537,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num 90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 3.5 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 3.5points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.y.left               : NULL
@@ -537,7 +554,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num -90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 3.5
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 3.5points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text                       : <ggplot2::element_text>
@@ -567,7 +585,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 2.8 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 2.8points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.x.top                 : <ggplot2::element_text>
@@ -582,7 +601,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 2.8 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 2.8points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.x.bottom              : NULL
@@ -598,7 +618,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.y.left                : NULL
@@ -614,7 +635,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.theta                 : NULL
@@ -630,7 +652,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.ticks                      : <ggplot2::element_line>
@@ -758,6 +781,7 @@
        $ legend.justification.right      : NULL
        $ legend.justification.inside     : NULL
         [list output truncated]
+       - attr(*, "class")= chr "gg"
        @ complete: logi TRUE
        @ validate: logi TRUE
 
@@ -765,10 +789,10 @@
 
     Code
       theme_nmfs(palette = "oceans", discrete = TRUE, interpolate = FALSE)
-    Message <cliMessage>
+    Message
       i The oceans palette has 6 colors.
     Output
-      <theme> List of 146
+      <theme>List of 146
        $ line                            : <ggplot2::element_line>
         ..@ colour       : chr "black"
         ..@ linewidth    : num 0.636
@@ -797,7 +821,8 @@
         ..@ vjust        : num 0.5
         ..@ angle        : num 0
         ..@ lineheight   : num 0.9
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : logi FALSE
         ..@ inherit.blank: logi TRUE
        $ title                           : <ggplot2::element_text>
@@ -845,7 +870,8 @@
         ..@ fill       : NULL
        $ spacing                         : 'simpleUnit' num 7points
         ..- attr(*, "unit")= int 8
-       $ margins                         : <ggplot2::margin> num [1:4] 7 7 7 7
+       $ margins                         : <ggplot2::margin> 'simpleUnit' num [1:4] 7points 7points 7points 7points
+       .. - attr(*, "unit")= int 8
        $ aspect.ratio                    : NULL
        $ axis.title                      : NULL
        $ axis.title.x                    : <ggplot2::element_text>
@@ -860,7 +886,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 3.5 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 3.5points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.top                : <ggplot2::element_text>
@@ -875,7 +902,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 3.5 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 3.5points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.x.bottom             : NULL
@@ -891,7 +919,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num 90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 3.5 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 3.5points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.title.y.left               : NULL
@@ -907,7 +936,8 @@
         ..@ vjust        : num 1
         ..@ angle        : num -90
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 3.5
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 3.5points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text                       : <ggplot2::element_text>
@@ -937,7 +967,8 @@
         ..@ vjust        : num 1
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 2.8 0 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 2.8points 0points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.x.top                 : <ggplot2::element_text>
@@ -952,7 +983,8 @@
         ..@ vjust        : num 0
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 2.8 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 2.8points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.x.bottom              : NULL
@@ -968,7 +1000,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 0
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 0points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi FALSE
        $ axis.text.y.left                : NULL
@@ -984,7 +1017,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 0 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 0points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.text.theta                 : NULL
@@ -1000,7 +1034,8 @@
         ..@ vjust        : NULL
         ..@ angle        : NULL
         ..@ lineheight   : NULL
-        ..@ margin       : <ggplot2::margin> num [1:4] 0 2.8 0 2.8
+        ..@ margin       : <ggplot2::margin> 'simpleUnit' num [1:4] 0points 2.8points 0points 2.8points
+       .. .. - attr(*, "unit")= int 8
         ..@ debug        : NULL
         ..@ inherit.blank: logi TRUE
        $ axis.ticks                      : <ggplot2::element_line>
@@ -1128,6 +1163,7 @@
        $ legend.justification.right      : NULL
        $ legend.justification.inside     : NULL
         [list output truncated]
+       - attr(*, "class")= chr "gg"
        @ complete: logi TRUE
        @ validate: logi TRUE
 
