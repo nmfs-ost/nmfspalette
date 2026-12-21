@@ -1,12 +1,23 @@
-# updates exiting pkgdown site for a repository
-# deploys to a branch gh-pages
-name: call-update-pkgdown
-# on specifies the build triggers. See more info at https://docs.github.com/en/actions/learn-github-actions/events-that-trigger-workflows
+# Create a new issue annually, on June 1, with a reminder to check that the
+# NOAA brand colors in this package are still accurate.
+name: check-brand-colors
 on:
-# this workflow runs on pushes to main
-  push:
-    branches: main
+  schedule:
+    - cron: '0 0 1 6 *'
+  workflow_dispatch:
 
 jobs:
-  call-workflow:
-    uses: nmfs-ost/ghactions4r/.github/workflows/update-pkgdown.yml@main
+  create-issue:
+    runs-on: ubuntu-latest
+    permissions:
+      issues: write
+    steps:
+      - name: Create Brand Color Check Issue
+        uses: imjohnbo/issue-bot@v3
+        with:
+          assignees: "${{ github.actor }}"
+          title: "Annual Reminder to Check Brand Colors"
+          body: |
+            This is an annual reminder to check that the {nmfspalette} colors are still aligned with the [NOAA Fisheries Brand Colors](https://drive.google.com/drive/folders/18qbYMUOzO1PTmxZk10aEGSki-kNI_8bg). If the brand colors have changed, please update the {nmfspalette} color palettes.
+
+          token: ${{ secrets.GITHUB_TOKEN }}
