@@ -73,7 +73,7 @@ ggplot(mtcars, aes(x = mpg, y = disp, color = as.factor(cyl))) +
   nmfspalette::theme_nmfs(discrete = TRUE, interpolate = TRUE, palette = "crustacean")
 ```
 
-<img src="man/figures/README-theme_example-1.png" alt="" width="100%" />
+<img src="man/figures/README-theme_example-1.png" alt="A scatterplot of the 'mtcars' dataset, showing 'mpg' and 'disp' on the x and y axes, respectively. The points, showing 'cyl', are colored with three shades of the nmfspalette 'crustacean' palette, which ranges from light to dark orange." width="100%" />
 
 ## Palettes
 
@@ -83,7 +83,7 @@ Use the `all_nmfs_palettes()` function to see all available palettes.
 all_nmfs_palettes()
 ```
 
-<img src="man/figures/README-all_pals-1.png" alt="" width="100%" />
+<img src="man/figures/README-all_pals-1.png" alt="All palettes from the nmfspalette package, each on a separate line. Six main monochrome palettes represent regions (&quot;oceans&quot; spans from light to dark blue and represents National, &quot;waves&quot; spans from light to dark teal represents West Coast, &quot;seagrass&quot; spans from light to dark green and represents Southeast, &quot;urchin&quot; spans from light to dark purple and represents Mid Atlantic, &quot;crustacean&quot; spans from light to dark orange and represents Alaska, and &quot;coral&quot; spans from light to dark red and represents Pacific Islands). One palette combines colors from each main monochrome palette to form a discrete palette representing each region (&quot;regional&quot;). Two alternative &quot;regional&quot; palettes have higher contrast and may be more discernable by those with color vision deficiency (&quot;regional_alt1&quot;, &quot;regional_alt2&quot;). Five palettes are identical to the main monochrome palettes, but with some differently-named colors (&quot;complement_teal&quot;, &quot;complement_seagrass&quot;, &quot;complement_urchin&quot;, &quot;complement_crustacean&quot;, &quot;complement_coral&quot;). Three monochrome palettes contain colors suited for backgrounds (&quot;background_sky&quot;, &quot;background_green&quot;, &quot;background_gray&quot;). One discrete palette contains 11 blue and gray core NOAA Fisheries colors (&quot;core&quot;). Four monochrome palettes contain NOAA &quot;alert&quot; colors (&quot;alert_red&quot;, &quot;alert_orange&quot;, &quot;alert_yellow&quot;, &quot;alert_green&quot;)." width="100%" />
 
 Use the `display_nmfs_palette()` function to see a specific palette.
 
@@ -97,7 +97,7 @@ These palettes contain 4 or 6 colors.
 display_nmfs_palette("oceans", 6)
 ```
 
-<img src="man/figures/README-displ_oceans-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_oceans-1.png" alt="A palette containing six colors, spanning from light to dark blue." width="100%" />
 
 #### waves
 
@@ -105,7 +105,7 @@ display_nmfs_palette("oceans", 6)
 display_nmfs_palette("waves", 4)
 ```
 
-<img src="man/figures/README-displ_waves-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_waves-1.png" alt="A palette containing four colors, spanning from light to dark teal." width="100%" />
 
 #### seagrass
 
@@ -113,7 +113,7 @@ display_nmfs_palette("waves", 4)
 display_nmfs_palette("seagrass", 4)
 ```
 
-<img src="man/figures/README-displ_seagrass-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_seagrass-1.png" alt="A palette containing four colors, spanning from light to dark green." width="100%" />
 
 #### urchin
 
@@ -121,7 +121,7 @@ display_nmfs_palette("seagrass", 4)
 display_nmfs_palette("urchin", 4)
 ```
 
-<img src="man/figures/README-displ_urchin-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_urchin-1.png" alt="A palette containing four colors, spanning from light to dark purple." width="100%" />
 
 #### crustacean
 
@@ -129,7 +129,7 @@ display_nmfs_palette("urchin", 4)
 display_nmfs_palette("crustacean", 4)
 ```
 
-<img src="man/figures/README-displ_crustacean-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_crustacean-1.png" alt="A palette containing four colors, spanning from light to dark orange." width="100%" />
 
 #### coral
 
@@ -137,7 +137,7 @@ display_nmfs_palette("crustacean", 4)
 display_nmfs_palette("coral", 4)
 ```
 
-<img src="man/figures/README-displ_coral-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_coral-1.png" alt="A palette containing four colors, spanning from light to dark red." width="100%" />
 
 #### regional (discrete)
 
@@ -145,7 +145,7 @@ display_nmfs_palette("coral", 4)
 display_nmfs_palette("regional", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_regional_web-1.png" alt="A palette containing colors from each main monochrome palette to form a discrete palette representing each region. The colors are dark blue, teal, green, purple, orange, and red." width="100%" />
 
 ##### Alternative regional palettes
 
@@ -161,13 +161,13 @@ as opposed to alternative palette 2.
 nmfspalette::display_nmfs_palette("regional_alt1", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web2-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_regional_web2-1.png" alt="A palette containing the first alternative palette with higher contrast than the main &quot;regional&quot; palette." width="100%" />
 
 ``` r
 nmfspalette::display_nmfs_palette("regional_alt2", 6)
 ```
 
-<img src="man/figures/README-displ_regional_web3-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_regional_web3-1.png" alt="A palette containing the second alternative palette with higher contrast than the main &quot;regional&quot; palette." width="100%" />
 
 ### NOAA Fisheries complementary colors
 
@@ -187,7 +187,7 @@ These palettes contain 4 colors.
 display_nmfs_palette("background_sky", 4)
 ```
 
-<img src="man/figures/README-displ_background_sky-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_background_sky-1.png" alt="A palette containing four colors suitable for backgrounds, ranging from dark to light blue." width="100%" />
 
 #### background green
 
@@ -195,7 +195,7 @@ display_nmfs_palette("background_sky", 4)
 display_nmfs_palette("background_green", 4)
 ```
 
-<img src="man/figures/README-displ_background_green-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_background_green-1.png" alt="A palette containing four colors suitable for backgrounds, ranging from dark to light green." width="100%" />
 
 #### background gray
 
@@ -203,7 +203,7 @@ display_nmfs_palette("background_green", 4)
 display_nmfs_palette("background_gray", 4)
 ```
 
-<img src="man/figures/README-displ_background_gray-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_background_gray-1.png" alt="A palette containing four colors suitable for backgrounds, ranging from dark to light gray." width="100%" />
 
 ### NOAA core colors (Fisheries version)
 
@@ -213,7 +213,7 @@ This palette contains 11 colors.
 display_nmfs_palette("core", 11)
 ```
 
-<img src="man/figures/README-displ_core-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_core-1.png" alt="A palette containing 11 blue and gray colors that represent the NOAA Fisheries core colors." width="100%" />
 
 ### NOAA alert colors
 
@@ -225,7 +225,7 @@ These palettes contain 4 colors.
 display_nmfs_palette("alert_red", 4)
 ```
 
-<img src="man/figures/README-displ_alert_red-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_alert_red-1.png" alt="A palette containing four colors, ranging from dark to light red." width="100%" />
 
 #### alert orange
 
@@ -233,7 +233,7 @@ display_nmfs_palette("alert_red", 4)
 display_nmfs_palette("alert_orange", 4)
 ```
 
-<img src="man/figures/README-displ_alert_orange-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_alert_orange-1.png" alt="A palette containing four colors, ranging from dark to light orange." width="100%" />
 
 #### alert yellow
 
@@ -241,7 +241,7 @@ display_nmfs_palette("alert_orange", 4)
 display_nmfs_palette("alert_yellow", 4)
 ```
 
-<img src="man/figures/README-displ_alert_yellow-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_alert_yellow-1.png" alt="A palette containing four colors, ranging from dark to light yellow." width="100%" />
 
 #### alert green
 
@@ -249,7 +249,7 @@ display_nmfs_palette("alert_yellow", 4)
 display_nmfs_palette("alert_green", 4)
 ```
 
-<img src="man/figures/README-displ_alert_green-1.png" alt="" width="100%" />
+<img src="man/figures/README-displ_alert_green-1.png" alt="A palette containing four colors, ranging from dark to light green." width="100%" />
 
 ## Examples
 
@@ -276,13 +276,12 @@ To use the palettes with `{ggplot2}`, the `scale_color_nmfs()` and
 
 ``` r
 library(ggplot2)
-p <- ggplot(iris, aes(Sepal.Width, Sepal.Length, color = Species)) +
+ggplot(iris, aes(Sepal.Width, Sepal.Length, color = Species)) +
   geom_point(size = 4) +
   scale_color_nmfs()
-p
 ```
 
-<img src="man/figures/README-default_plot-1.png" alt="" width="100%" />
+<img src="man/figures/README-default_plot-1.png" alt="A scatterplot of the 'iris' dataset, showing 'Sepal.Width' and 'Sepal.Length' on the x and y axes, respectively. The points are colored with three shades of the nmfspalette 'oceans' palette, which ranges from light to dark blue." width="100%" />
 
 `scale_fill_nmfs()` does not have a default and therefore requires a
 named argument, this is an example using the “crustacean” palette:
@@ -293,7 +292,7 @@ ggplot(faithfuld, aes(waiting, eruptions)) +
   scale_fill_nmfs(palette = "crustacean", discrete = FALSE, reverse = TRUE)
 ```
 
-<img src="man/figures/README-scale_fill_example-1.png" alt="" width="100%" />
+<img src="man/figures/README-scale_fill_example-1.png" alt="A raster of the 'faithfuld' dataset, showing 'waiting' and 'eruptions' on the x and y axes, respectively. The pixels, showing density, are colored with continuous shades of the nmfspalette 'crustacean' palette, which ranges from light to dark orange." width="100%" />
 
 ------------------------------------------------------------------------
 
