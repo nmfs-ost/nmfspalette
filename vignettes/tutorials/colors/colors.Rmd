@@ -1,6 +1,6 @@
 ---
 title: "Tutorial"
-author: "Christine Stawitz"
+author: "Christine Stawitz & Sophie Breitbart"
 output: learnr::tutorial
 runtime: shiny_prerendered
 description: Introduction to the nmfspalette package
@@ -23,33 +23,69 @@ data(package = "palmerpenguins")
 
 ## The colors and palettes
 
-The package comes with six monochrome palettes and two palettes that combine colors from multiple palettes for discrete color scales. The monochrome palettes are called oceans, waves, seagrass, urchin, crustacean, and coral. You can generate palettes of any size in these six palettes using `nmfs_palette` and display them using `display_nmfs_palette.` 
+The package comes with 22 palettes:
 
-Try modifying the number of colors in the palette in the example below to increase the colors in the package. Or use one of the other named palettes (names above).
+- six main monochrome palettes, each representing a different region ("oceans" represents National, "waves" represents West Coast, "seagrass" represents Southeast, "urchin" represents Mid Atlantic, "crustacean" represents Alaska, and "coral" represents Pacific Islands).
+- a palette that combines colors from each main monochrome palette to form a discrete palette representing each region ("regional").
+- two alternative "regional" palettes that have higher contrast and may be more discernable by those with color vision deficiency ("regional_alt1", "regional_alt2").
+- five palettes that are identical to the main monochrome palettes, but with some differently-named colors ("complement_teal", "complement_seagrass", "complement_urchin", "complement_crustacean", "complement_coral").
+- three monochrome palettes that contain colors suited for backgrounds ("background_sky", "background_green", "background_gray").
+- one discrete palette containing 11 core NOAA Fisheries colors ("core").
+- four monochrome palettes containing NOAA "alert" colors ("alert_red", "alert_orange", "alert_yellow", "alert_green").
 
-```{r palettes, exercise = TRUE}
-mypal <- nmfs_palette("oceans")
-mypal(3)
+You can generate an image showing all color palettes using `all_nmfs_palettes()`.
 
-display_nmfs_palette("oceans", 10)
+```{r all_palettes, exercise = TRUE}
+all_nmfs_palettes()
 ```
 
+You can display palettes of any size using `display_nmfs_palette.` Try increasing and decreasing the number of colors in the example palette, below. Or use one of the other named palettes (names above).
+
+```{r display-palettes, exercise = TRUE}
+display_nmfs_palette("oceans", 10)
+
+display_nmfs_palette("alert_yellow", 3)
+```
+
+To return the color hex codes within the palettes, use `nmfs_palette`. 
+
+```{r colors-in-palettes, exercise = TRUE}
+nmfs_palette("oceans")(10)
+
+nmfs_palette("alert_yellow")(3)
+```
+
+`nmfs_cols` returns the hex codes for single colors used in the palettes (stored in the ["nmfs_cols.R" file](https://github.com/nmfs-ost/nmfspalette/blob/main/R/nmfs_cols.R)).
+
+```{r indiv-colors, exercise = TRUE}
+nmfs_cols("national")
+
+nmfs_cols("bright_teal")
+```
 
 ## Using with `ggplot2`
 
-To include these palettes in plots made with `ggplot2`, you can use the `scale_color_nmfs()` function. Try out some of the other palettes in `scale_color_nmfs()`
+To include these palettes in plots made with `ggplot2`, you can use the `scale_color_nmfs()` function. Try out some of the other palettes, too.
 
 ```{r ggplotthemes, echo=FALSE, message=FALSE, warning=FALSE, exercise = TRUE}
-p <- ggplot(penguins, aes(flipper_length_mm, body_mass_g, color = species)) +
-  geom_point(size = 4) +
+ggplot(penguins, aes(flipper_length_mm, body_mass_g, color = species)) +
+  geom_point(size = 1, shape = 21, fill = "white", stroke = 2) +
   ylab("Body Mass (g)") +
   xlab("Flipper Length (mm)") +
   theme_bw() +
-  scale_color_nmfs("coral")
-p
+  scale_color_nmfs("urchin")
 ```
 
 By default, this uses the `oceans` palette. Try out continuous data types using `scale_fill_nmfs()`.
+
+```{r ggplotthemes2, echo=FALSE, message=FALSE, warning=FALSE, exercise = TRUE}
+ggplot(penguins, aes(bill_length_mm, bill_depth_mm, fill = species)) +
+  geom_point(size = 4, shape = 21, color = "black") +
+  ylab("Bill Length (mm)") +
+  xlab("Bill Depth (mm)") +
+  theme_bw() +
+  scale_fill_nmfs("seagrass")
+```
 
 ```{r ggplotfill, exercise = TRUE}
 ggplot(faithfuld, aes(waiting, eruptions)) +
@@ -57,3 +93,22 @@ ggplot(faithfuld, aes(waiting, eruptions)) +
   scale_fill_nmfs(palette = "crustacean", discrete = FALSE, reverse = TRUE)
 ```
 
+To indicate whether plot elements should reflect the specific colors in a palette, or show palette colors and interpolated values, set the `interpolate` argument to TRUE or FALSE.
+
+```{r interpolate, exercise = TRUE, message = FALSE, warning = FALSE}
+ggplot(mtcars, aes(x = mpg, y = disp, color = as.factor(cyl))) +
+  geom_point(size = 3) +
+  scale_color_nmfs(discrete = TRUE, interpolate = TRUE, palette = "crustacean")
+
+ggplot(mtcars, aes(x = mpg, y = disp, color = as.factor(cyl))) +
+  geom_point(size = 3) +
+  scale_color_nmfs(discrete = TRUE, interpolate = FALSE, palette = "crustacean")
+```
+
+Finally, you can apply a NMFS-colored theme to your ggplot objects with `theme_nmfs()`.
+
+```{r theming, exercise = TRUE, message = FALSE, warning = FALSE}
+ggplot(mtcars, aes(x = mpg, y = disp, fill = as.factor(cyl))) +
+  geom_point(size = 3, shape = 23) +
+  nmfspalette::theme_nmfs(palette = "waves")
+```
