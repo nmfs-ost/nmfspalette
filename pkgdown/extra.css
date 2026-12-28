@@ -5,15 +5,15 @@ body {
   font-family: "Open Sans", sans-serif;
   font-size: 14px;
   line-height: 1.42857143;
-  color: #000000;
+  color: #00467f;
   background-color: #FFFFFF;
 }
 
-.fas fa-home fa-lg{
+.fas.fa-home.fa-lg{
   background-color: #FFFFFF;
 }
 
-h1, h2, h3, h4, h5, h6, p {
+h1, h2, h3, h4, h5, h6 {
   font-family: "Open Sans", sans-serif;
   color: #00467f;
 }
@@ -50,20 +50,10 @@ p {
   line-height: 19px;
   margin-bottom: .9em;
   text-align: left;
-  color: #000000;
+  color: #213f4b;
 }
 
-h1.title {
-  font-family: "Open Sans", sans-serif;
-  font-size: 40px;
-  line-height: 40px;
-  margin-bottom: 25px;
-  letter-spacing: 0px;
-  font-weight: 700;
-  color: #00467f;
-}
-
-h1.mobile {
+h1.title, h1.mobile {
   font-family: "Open Sans", sans-serif;
   font-size: 40px;
   line-height: 40px;
@@ -74,9 +64,9 @@ h1.mobile {
 }
 
 a { font-weight: bold; }
-a:link { color: #007eb2;	}
-a:visited { color: #007eb2;	}
-a:hover { color: #007eb2; }
+a:link { color: #0b535e;	}
+a:visited { color: #083e46;	}
+a:hover { color: #0b535e; } 
 
 .leftAlignImage img, .rightAlignImage img {
   width: 200px;
@@ -114,70 +104,59 @@ a:hover { color: #007eb2; }
 .navbar {
   margin-bottom: 0px;
   border-radius: 0px;
-  color: #FFFFFF;
-  background-color: #054698;
+  color: #51595d;
+  background-color: #FFFFFF;
   width: auto;
 }
 
-.navbar-default .navbar-nav>li>a {
-    color: #FFFFFF;
-    background-color: #054698;
-} /*navbar text*/
+.navbar-default .navbar-nav > li > a,
+.navbar-default .navbar-link,
+.nav > li {
+  color: #51595d;
+  background-color: #FFFFFF;
+}
 
-
-.navbar-default .navbar-link {
-    color: #FFFFFF;
-} /*navbar link*/
-
-.navbar-default .navbar-link:focus, .navbar-default .navbar-link:hover {
-  color: #FFFFFF;
+.navbar-default .navbar-link:focus,
+.navbar-default .navbar-link:hover {
+  color: #00467f;
   text-decoration: underline;
 }
 
-.nav>li {
-    position: relative;
-    color: #054698;
-}
-
-.navbar-default .navbar-nav>li>a:focus, .navbar-default .navbar-nav>li>a:hover {
+.navbar-default .navbar-nav > li > a:focus,
+.navbar-default .navbar-nav > li > a:hover,
+.navbar-default .navbar-nav > .open > a,
+.navbar-default .navbar-nav > .open > a:focus,
+.navbar-default .navbar-nav > .open > a:hover,
+.navbar-default .navbar-nav > .active > a,
+.navbar-default .navbar-nav > .active > a:focus,
+.navbar-default .navbar-nav > .active > a:hover {
   color: #FFFFFF;
+  background-color: #00467f;
   text-decoration: underline;
 }
 
-.navbar-default .navbar-nav>.open>a, .navbar-default .navbar-nav>.open>a:focus, .navbar-default .navbar-nav>.open>a:hover {
-  color: #FFFFFF;
-  text-decoration: underline;
-  background-color: #054698;
-}
-
-.navbar-default .navbar-nav>.active>a, .navbar-default .navbar-nav>.active>a:focus, .navbar-default .navbar-nav>.active>a:hover {
-    color: #FFFFFF;
-    background-color: #054698;
-    text-decoration: underline;
-} /*Home button*/
-
+/*---Table of contents in the vignettes---*/
 nav[data-toggle='toc'] .nav > li > a {
-    padding: 4px 20px 4px 6px;
-    font-size: 1.5rem;
-    font-weight: 400;
-    color: #00467f;
-    background-color: #FFFFFF;
-} /*Table of content in the vignettes*/
-
-nav[data-toggle='toc'] .nav > li > a:focus,  nav[data-toggle='toc'] .nav > li > a:hover{
-   color: #00467f;
-   background-color: #FFFFFF;
+  padding: 4px 20px 4px 6px;
+  font-size: 1.5rem;
+  font-weight: 400;
+  color: #51595d;
+  background-color: #FFFFFF;
 }
 
-nav[data-toggle='toc'] .nav > .active > a, nav[data-toggle='toc'] .nav > .active:hover > a, nav[data-toggle='toc'] .nav > .active:focus > a {
+nav[data-toggle='toc'] .nav > li > a:focus,
+nav[data-toggle='toc'] .nav > li > a:hover,
+nav[data-toggle='toc'] .nav > .active > a,
+nav[data-toggle='toc'] .nav > .active:hover > a,
+nav[data-toggle='toc'] .nav > .active:focus > a {
   color: #FFFFFF;
+  background-color: #00467f;
 }
 
 /*---footer---*/
 footer {
   font-size: 14px;
-  color: #00467f;
-  background-color: #FFFFFF;
+  color: #51595d;
   padding-top: 15px;
   margin-bottom: 0px;
   border-radius: 0px;
@@ -188,9 +167,9 @@ footer p {
   margin-left: 3px;
   margin-right: 3px;
   text-align: Center;
-  color: #00467f;
+  color: #51595d;
 }
 
-footer a:link { color: #00467f; text-decoration: none; }
-footer a:visited { color: #00467f; text-decoration: none; }
-footer a:hover { color: #00467f; text-decoration: none; }
+footer a:link { color: #51595d; text-decoration: none; }
+footer a:visited { color: #0b535e; text-decoration: none; }
+footer a:hover { color: #213f4b; text-decoration: none; }
