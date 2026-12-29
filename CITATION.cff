@@ -1,0 +1,28 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite it as below."
+type: software
+title: "nmfspalette: A Color Palette for NOAA Fisheries"
+abstract: "This is a package that implements a color palette in line with the NOAA Fisheries Branding Guide."
+version: "3.3.0.000"
+doi: 10.5281/zenodo.12700204
+authors:
+  - family-names: "Stawitz"
+    given-names: "Christine"
+    email: "christine.stawitz@noaa.gov"
+  - family-names: "Li"
+    given-names: "Bai"
+    email: "bai.li@noaa.gov"
+  - family-names: "Breitbart"
+    given-names: "Sophie"
+    email: "sophie.breitbart@noaa.gov"
+  - family-names: "Doering"
+    given-names: "Kathryn"
+    email: "kathryn.doering@noaa.gov"
+  - family-names: "Saul"
+    given-names: "Steve"
+    email: "steven.saul@noaa.gov"
+  - family-names: "Bredeck"
+    given-names: "Sam"
+    email: "samantha.bredeck@noaa.gov"
+repository-code: "https://github.com/nmfs-ost/nmfspalette"
+url: "https://github.com/nmfs-ost/nmfspalette"

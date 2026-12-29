@@ -6,8 +6,8 @@
 <!-- badges: start -->
 
 [![call-r-cmd-check](https://github.com/nmfs-ost/nmfspalette/actions/workflows/call-r-cmd-check.yml/badge.svg)](https://github.com/nmfs-ost/nmfspalette/actions/workflows/call-r-cmd-check.yml)
-
 [![coverage](https://img.shields.io/endpoint?url=https://raw.githubusercontent.com/nmfs-ost/nmfspalette/refs/heads/badges/coverage-badge.json)](https://github.com/nmfs-ost/nmfspalette/tree/badges)
+[![DOI:10.5281/zenodo.12700204](https://zenodo.org/badge/DOI/10.5281/zenodo.12700204.svg)](https://doi.org/10.5281/zenodo.12700204)
 
 <!-- badges: end -->
 

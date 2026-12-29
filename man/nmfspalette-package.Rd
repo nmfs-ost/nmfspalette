@@ -36,7 +36,7 @@ Other contributors:
 \itemize{
   \item Kathryn Doering \email{kathryn.doering@noaa.gov} [contributor]
   \item Steve Saul \email{steven.saul@noaa.gov} [contributor]
-  \item Sam Schiano \email{samantha.schiano@noaa.gov} [contributor]
+  \item Sam Bredeck \email{samantha.bredeck@noaa.gov} [contributor]
 }
 
 }
