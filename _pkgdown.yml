@@ -6,9 +6,11 @@ navbar:
     - github
     - issue
     - articles
+    - tutorial
 
   components:
     home:
+      text: Home
       icon: fas fa-home fa-lg
       href: index.html
 
@@ -36,7 +38,8 @@ navbar:
       - text: Testing palettes for color vision deficiency
         href: articles/testing-cvd.html
 
-    tutorials:
-      - name: colors
-        title: Using nmfspalette colors
-        url: https://cstawitz.shinyapps.io/colors/
+    tutorial:
+      text: Tutorial
+      icon: fa-regular fa-map
+      href: https://cstawitz.shinyapps.io/colors/
+      target: "_blank"

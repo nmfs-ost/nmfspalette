@@ -68,6 +68,7 @@ show_cvd_pals <- function(palette) {
 
 # Test main palettes
 ```{r fig.align='center'}
+#| fig-alt: Each of the 7 main nmfspalette palettes are shown alongside 3 additional palettes approximating how someone with each type of color vision deficiency (protanopia, deutanopia, and tritanopia) would perceive the original palette.
 # import main palettes from nmfs_cols.R file
 core_nmfs_pals <- list(
   `oceans` = nmfs_cols("pale_sea_blue", "light_sea_blue", "processblue", "reflexblue", "national", "o50pblack"),
@@ -119,6 +120,7 @@ alt_regional_pals <- list(
 
 ## Show alternative palettes
 ```{r fig.align='center'}
+#| fig-alt: Each of the 2 alternative nmfspalette 'regional' palettes are shown alongside 3 additional palettes approximating how someone with each type of color vision deficiency (protanopia, deutanopia, and tritanopia) would perceive the original palette.
 for (i in 1:length(alt_regional_pals)) {
   print(names(alt_regional_pals)[i])
   show_cvd_pals(alt_regional_pals[[i]])
@@ -127,6 +129,7 @@ for (i in 1:length(alt_regional_pals)) {
 
 ## Show alternative palettes in figures
 ```{r message=FALSE, warning=FALSE, fig.width=7, fig.height=5}
+#| fig-alt: Eight scatterplots, with palette color on the x axis and an unimportant variable "y" on the y axis. Each set of four plots shows some ascending points to illustrate how an alternative nmfspalette 'regional' palette would look to someone with and without each type of color vision deficiency (protanopia, deutanopia, and tritanopia).
 show_cvd_plots <- function(pal,
                            pal_name) {
   test_data <- data.frame(
@@ -201,9 +204,11 @@ for (i in 1:length(alt_regional_pals)) {
 Both alternative regional palettes ("regional_alt1" and "regional_alt2", respectively) are available in the package.
 
 ```{r, fig.height = 2, fig.align='center'}
+#| fig-alt: A palette containing the first alternative palette with higher contrast than the main "regional" palette.
 display_nmfs_palette("regional_alt1", 6)
 ```
 
 ```{r, fig.height = 2, fig.align='center'}
+#| fig-alt: A palette containing the second alternative palette with higher contrast than the main "regional" palette.
 display_nmfs_palette("regional_alt2", 6)
 ```
